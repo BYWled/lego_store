@@ -1,6 +1,6 @@
 # 乐购商城 (LeGou Store) - 原生前端电商平台实战
 
-[![GitHub stars](https://img.shields.io/github/stars/BYWled/lego_store?style=flat-square&logo=github)](https://github.com/BYWled/lego_store) [![Gitee](https://img.shields.io/badge/Gitee-Project-c71d23?style=flat-square&logo=gitee&logoColor=white)](https://gitee.com/BYWled/legou_store)
+[![GitHub stars](https://img.shields.io/github/stars/BYWled/lego_store?style=flat-square&logo=github)](https://github.com/BYWled/lego_store) [![Gitee](https://img.shields.io/badge/Gitee-Project-c71d23?style=flat-square&logo=gitee&logoColor=white)](https://gitee.com/BYWled/legou_store) [![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red?style=flat-square)](LICENSE)
 
 ## 1\. 项目简介
 
